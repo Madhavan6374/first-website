@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.header{
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0),rgba(0,0,0,0)),url(images/skincare\ intro.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 16px;
+    position: relative;
+}
+
+.nav-links ul li a{
+    color: rgb(125, 74, 7);
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background:rgb(233, 224, 224);
+    display: flex;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover:after{
+    width:100%;
+}
+
+.nav-links a{
+    justify-content: center;
+    padding: 0%;
+    align-items: center;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: rgb(236, 234, 230);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 185px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid rgba(255,255,255,0.6);
+}
+
+.search span {
+    font-size: 23px;
+}
+
+.search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.search input::placeholder {
+    color: rgba(255,255,255,0.8);
+}
+
+.bag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: white;
+}
+
+.bag-count {
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*hero*/
+
+.hero-content {
+    position: absolute;
+    top: 16.5%;
+    left: 5.1%;
+    max-width: 380px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 8px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 3px;
+    font-size: 10px;
+    margin-bottom: 16px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 3.6vw, 47px);
+    font-weight: 400;
+    line-height: 1.07;
+    letter-spacing: -1px;
+    color: aliceblue;
+}
+
+.hero-content p {
+    max-width: 290px;
+    margin-top: 14px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: rgb(34, 31, 31);
+}
+
+.shop-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 102px;
+    padding: 10px 12px;
+    margin-top: 22px;
+    background: #3e2924;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background: #745344;
+}
+
+.shop-button span {
+    font-size: 17px;
+}
+
+nav .fa{
+    display: none;
+}
+@media(max-width:700px){
+    .nav-links ul li{
+        display: block;
+    }
+    .nav-links{
+        position: absolute;
+        background: wheat;
+        height: 100vh;
+        width: 200px;
+        top: 0;
+        right: -200px;
+        text-align: left;
+        z-index: 2;
+    }
+    nav .fa{
+        display: block;
+        color: aliceblue;
+        margin: 10px;
+        font-size: 22px;
+        cursor: pointer;
+    }
+    .nav-links ul{
+        padding: 30px;
+    }
+}

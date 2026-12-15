@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ssreaskin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="header">
+        <nav>
+
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <i class="fa fa-bars" onclick="showMenu()"></i>
+
+            </div>
+
+            <div class="logo">ssèraskin'</div>
+
+            <div class="nav-right">
+                <div class="search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search...">
+                </div>
+
+                <div class="bag">
+                    Bag <span class="bag-count">0</span>
+                </div>
+            </div>
+        </nav>
+
+<!------Hero section------->
+
+        <div class="hero-content">
+            <span class="tag">Skin-First Care</span>
+            <h1>
+                Gentle Clinical<br>
+                Formulas,<br>
+                Confident Skin
+            </h1>
+            <p>
+                Clinically throughtful ingredients that respect your<br>
+                barrier and keep routines simple
+            </p>
+             <a href="#" class="shop-button">
+                Shop Now <span>→</span>
+            </a>
+        </div>
+
+    </section>
+    <script>
+
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+
+    </script>
+    
+</body>
+</html>
